@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:02:49Z",
+ "generated": "2026-12-26T15:53:13Z",
  "source": "https://pepstracker.com",
  "docs": "https://pepstracker.com/data",
  "license": "Free to use with attribution to PepsTracker (pepstracker.com).",
@@ -7,6 +7,6 @@
  "vendors": 27,
  "compounds": 86,
  "listings": 1458,
- "history_days": 171,
+ "history_days": 172,
  "history_start": "2026-06-01"
 }
