@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T17:18:00Z",
+ "generated": "2027-01-01T17:40:55Z",
  "note": "Track-record metrics computed from PepsTracker's own daily price records. Price-data metrics only - not a rating of product quality, purity or safety.",
  "window_days": 30,
- "best_price_records_in_window": 2494,
+ "best_price_records_in_window": 2580,
  "vendors": [
   {
    "id": "atomik",
